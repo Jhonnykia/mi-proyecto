@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda de Productos</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+            padding: 40px;
+        }
+        
+        h1 {
+            text-align: center;
+            font-size: 3em;
+            color: #667eea;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: #764ba2;
+            font-size: 1.2em;
+            margin-bottom: 40px;
+        }
+        
+        .header {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 20px;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 10px;
+            color: white;
+            margin-bottom: 30px;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+        
+        .products {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        
+        .product-item {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 20px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .product-item:hover {
+            transform: translateX(5px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.2);
+        }
+        
+        .product-name {
+            font-weight: bold;
+            color: #333;
+            font-size: 1.05em;
+        }
+        
+        .product-price {
+            text-align: right;
+            color: #764ba2;
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🛍️ TIENDA ONLINE</h1>
+        <p class="subtitle">Explora nuestros mejores productos</p>
+        
+        <div class="header">
+            <div>Producto</div>
+            <div>Precio</div>
+        </div>
+        
+        <div class="products">
+            <div class="product-item">
+                <div class="product-name">Laptop Pro 15"</div>
+                <div class="product-price">$1,299.00</div>
+            </div>
+            <div class="product-item">
+                <div class="product-name">Mouse Inalámbrico</div>
+                <div class="product-price">$49.99</div>
+            </div>
+            <div class="product-item">
+                <div class="product-name">Teclado Mecánico RGB</div>
+                <div class="product-price">$199.99</div>
+            </div>
+            <div class="product-item">
+                <div class="product-name">Monitor 4K 27"</div>
+                <div class="product-price">$599.00</div>
+            </div>
+            <div class="product-item">
+                <div class="product-name">Headphones Bluetooth</div>
+                <div class="product-price">$149.99</div>
+            </div>
+            <div class="product-item">
+                <div class="product-name">Webcam Full HD</div>
+                <div class="product-price">$89.99</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
