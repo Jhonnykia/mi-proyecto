@@ -1,2 +1,2 @@
 # Mi Proyecto
-Esta es una prueba y sera en Python.
+Está es una prueba y será en Python.
